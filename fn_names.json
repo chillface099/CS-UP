@@ -1,0 +1,3002 @@
+[
+  {
+    "id": "skin-e757fd7191f9_0",
+    "name": "★ Hand Wraps | Spruce DDPAT (Factory New)",
+    "weapon": "Hand Wraps",
+    "pattern": "Spruce DDPAT"
+  },
+  {
+    "id": "skin-7646a28247e0_0",
+    "name": "★ Hand Wraps | Desert Shamagh (Factory New)",
+    "weapon": "Hand Wraps",
+    "pattern": "Desert Shamagh"
+  },
+  {
+    "id": "skin-71c8a21234d4_0",
+    "name": "★ Hand Wraps | Badlands (Factory New)",
+    "weapon": "Hand Wraps",
+    "pattern": "Badlands"
+  },
+  {
+    "id": "skin-e728cedb22fe_0",
+    "name": "�� Hand Wraps | CAUTION! (Factory New)",
+    "weapon": "Hand Wraps",
+    "pattern": "CAUTION!"
+  },
+  {
+    "id": "skin-03513562b183_0",
+    "name": "★ Hand Wraps | Duct Tape (Factory New)",
+    "weapon": "Hand Wraps",
+    "pattern": "Duct Tape"
+  },
+  {
+    "id": "skin-a4133c8cedcb_0",
+    "name": "★ Hand Wraps | Cobalt Skulls (Factory New)",
+    "weapon": "Hand Wraps",
+    "pattern": "Cobalt Skulls"
+  },
+  {
+    "id": "skin-438616f5a678_0",
+    "name": "★ Hand Wraps | Overprint (Factory New)",
+    "weapon": "Hand Wraps",
+    "pattern": "Overprint"
+  },
+  {
+    "id": "skin-cde47366da64_0",
+    "name": "★ Hand Wraps | Giraffe (Factory New)",
+    "weapon": "Hand Wraps",
+    "pattern": "Giraffe"
+  },
+  {
+    "id": "skin-51c5ce405526_0",
+    "name": "★ Hand Wraps | Arboreal (Factory New)",
+    "weapon": "Hand Wraps",
+    "pattern": "Arboreal"
+  },
+  {
+    "id": "skin-fb30d56f4210_0",
+    "name": "★ Hand Wraps | Leather (Factory New)",
+    "weapon": "Hand Wraps",
+    "pattern": "Leather"
+  },
+  {
+    "id": "skin-be5a5c9a12c2_0",
+    "name": "★ Hand Wraps | Constrictor (Factory New)",
+    "weapon": "Hand Wraps",
+    "pattern": "Constrictor"
+  },
+  {
+    "id": "skin-1f6ac4772c2b_0",
+    "name": "★ Hand Wraps | Slaughter (Factory New)",
+    "weapon": "Hand Wraps",
+    "pattern": "Slaughter"
+  },
+  {
+    "id": "skin-d8671b33d6d9_0",
+    "name": "★ Moto Gloves | Eclipse (Factory New)",
+    "weapon": "Moto Gloves",
+    "pattern": "Eclipse"
+  },
+  {
+    "id": "skin-6bd9ed91c37e_0",
+    "name": "★ Moto Gloves | Turtle (Factory New)",
+    "weapon": "Moto Gloves",
+    "pattern": "Turtle"
+  },
+  {
+    "id": "skin-38236b83de3c_0",
+    "name": "★ Moto Gloves | Blood Pressure (Factory New)",
+    "weapon": "Moto Gloves",
+    "pattern": "Blood Pressure"
+  },
+  {
+    "id": "skin-a35568f027a4_0",
+    "name": "★ Moto Gloves | Finish Line (Factory New)",
+    "weapon": "Moto Gloves",
+    "pattern": "Finish Line"
+  },
+  {
+    "id": "skin-509033032197_0",
+    "name": "★ Moto Gloves | POW! (Factory New)",
+    "weapon": "Moto Gloves",
+    "pattern": "POW!"
+  },
+  {
+    "id": "skin-5cbc5bc584a3_0",
+    "name": "★ Moto Gloves | 3rd Commando Company (Factory New)",
+    "weapon": "Moto Gloves",
+    "pattern": "3rd Commando Company"
+  },
+  {
+    "id": "skin-a363d8de9765_0",
+    "name": "★ Moto Gloves | Spearmint (Factory New)",
+    "weapon": "Moto Gloves",
+    "pattern": "Spearmint"
+  },
+  {
+    "id": "skin-b3e2c06aad05_0",
+    "name": "★ Moto Gloves | Boom! (Factory New)",
+    "weapon": "Moto Gloves",
+    "pattern": "Boom!"
+  },
+  {
+    "id": "skin-0ab789f2f54c_0",
+    "name": "★ Moto Gloves | Smoke Out (Factory New)",
+    "weapon": "Moto Gloves",
+    "pattern": "Smoke Out"
+  },
+  {
+    "id": "skin-510d868c343b_0",
+    "name": "★ Moto Gloves | Cool Mint (Factory New)",
+    "weapon": "Moto Gloves",
+    "pattern": "Cool Mint"
+  },
+  {
+    "id": "skin-bfd054b9c87b_0",
+    "name": "★ Moto Gloves | Polygon (Factory New)",
+    "weapon": "Moto Gloves",
+    "pattern": "Polygon"
+  },
+  {
+    "id": "skin-27fbe222018d_0",
+    "name": "★ Moto Gloves | Transport (Factory New)",
+    "weapon": "Moto Gloves",
+    "pattern": "Transport"
+  },
+  {
+    "id": "skin-b8f492474850_0",
+    "name": "★ Driver Gloves | Brocade Crane (Factory New)",
+    "weapon": "Driver Gloves",
+    "pattern": "Brocade Crane"
+  },
+  {
+    "id": "skin-d9b9add3d4ae_0",
+    "name": "★ Driver Gloves | Brocade Flowers (Factory New)",
+    "weapon": "Driver Gloves",
+    "pattern": "Brocade Flowers"
+  },
+  {
+    "id": "skin-f9ff211df27d_0",
+    "name": "★ Driver Gloves | Dragon Fists (Factory New)",
+    "weapon": "Driver Gloves",
+    "pattern": "Dragon Fists"
+  },
+  {
+    "id": "skin-2d7a4c354277_0",
+    "name": "★ Driver Gloves | Garden (Factory New)",
+    "weapon": "Driver Gloves",
+    "pattern": "Garden"
+  },
+  {
+    "id": "skin-25977544c37d_0",
+    "name": "★ Driver Gloves | Hand Sweaters (Factory New)",
+    "weapon": "Driver Gloves",
+    "pattern": "Hand Sweaters"
+  },
+  {
+    "id": "skin-c79f644ef9e1_0",
+    "name": "★ Driver Gloves | Plum Quill (Factory New)",
+    "weapon": "Driver Gloves",
+    "pattern": "Plum Quill"
+  },
+  {
+    "id": "skin-f31ff8147493_0",
+    "name": "★ Driver Gloves | Seigaiha (Factory New)",
+    "weapon": "Driver Gloves",
+    "pattern": "Seigaiha"
+  },
+  {
+    "id": "skin-b1dcd2af898f_0",
+    "name": "★ Driver Gloves | Wave Chaser (Factory New)",
+    "weapon": "Driver Gloves",
+    "pattern": "Wave Chaser"
+  },
+  {
+    "id": "skin-e8384ee7aa31_0",
+    "name": "★ Driver Gloves | Lunar Weave (Factory New)",
+    "weapon": "Driver Gloves",
+    "pattern": "Lunar Weave"
+  },
+  {
+    "id": "skin-30ad2640a228_0",
+    "name": "★ Driver Gloves | Snow Leopard (Factory New)",
+    "weapon": "Driver Gloves",
+    "pattern": "Snow Leopard"
+  },
+  {
+    "id": "skin-5410329f8334_0",
+    "name": "★ Driver Gloves | Queen Jaguar (Factory New)",
+    "weapon": "Driver Gloves",
+    "pattern": "Queen Jaguar"
+  },
+  {
+    "id": "skin-6875abfca574_0",
+    "name": "★ Driver Gloves | Convoy (Factory New)",
+    "weapon": "Driver Gloves",
+    "pattern": "Convoy"
+  },
+  {
+    "id": "skin-7b51c8bd957b_0",
+    "name": "★ Driver Gloves | Imperial Plaid (Factory New)",
+    "weapon": "Driver Gloves",
+    "pattern": "Imperial Plaid"
+  },
+  {
+    "id": "skin-941014ee5a6e_0",
+    "name": "★ Driver Gloves | Crimson Weave (Factory New)",
+    "weapon": "Driver Gloves",
+    "pattern": "Crimson Weave"
+  },
+  {
+    "id": "skin-3344646c8178_0",
+    "name": "★ Driver Gloves | Rezan the Red (Factory New)",
+    "weapon": "Driver Gloves",
+    "pattern": "Rezan the Red"
+  },
+  {
+    "id": "skin-ead101bfb2c9_0",
+    "name": "★ Driver Gloves | King Snake (Factory New)",
+    "weapon": "Driver Gloves",
+    "pattern": "King Snake"
+  },
+  {
+    "id": "skin-52a9a70cdd76_0",
+    "name": "★ Driver Gloves | Diamondback (Factory New)",
+    "weapon": "Driver Gloves",
+    "pattern": "Diamondback"
+  },
+  {
+    "id": "skin-56be8a3a2bb8_0",
+    "name": "★ Driver Gloves | Overtake (Factory New)",
+    "weapon": "Driver Gloves",
+    "pattern": "Overtake"
+  },
+  {
+    "id": "skin-31ec4a2f49a1_0",
+    "name": "★ Driver Gloves | Black Tie (Factory New)",
+    "weapon": "Driver Gloves",
+    "pattern": "Black Tie"
+  },
+  {
+    "id": "skin-5e8f5f1fecb1_0",
+    "name": "★ Driver Gloves | Racing Green (Factory New)",
+    "weapon": "Driver Gloves",
+    "pattern": "Racing Green"
+  },
+  {
+    "id": "skin-7b77498783da_0",
+    "name": "★ Specialist Gloves | Lime Polycam (Factory New)",
+    "weapon": "Specialist Gloves",
+    "pattern": "Lime Polycam"
+  },
+  {
+    "id": "skin-1f8f2cadf55b_0",
+    "name": "★ Specialist Gloves | Cloud Chaser (Factory New)",
+    "weapon": "Specialist Gloves",
+    "pattern": "Cloud Chaser"
+  },
+  {
+    "id": "skin-6d087aad2621_0",
+    "name": "★ Specialist Gloves | Blackbook (Factory New)",
+    "weapon": "Specialist Gloves",
+    "pattern": "Blackbook"
+  },
+  {
+    "id": "skin-cc0d5dff95fc_0",
+    "name": "★ Specialist Gloves | Chocolate Chesterfield (Factory New)",
+    "weapon": "Specialist Gloves",
+    "pattern": "Chocolate Chesterfield"
+  },
+  {
+    "id": "skin-da1393aefb9c_0",
+    "name": "★ Specialist Gloves | Pillow Punchers (Factory New)",
+    "weapon": "Specialist Gloves",
+    "pattern": "Pillow Punchers"
+  },
+  {
+    "id": "skin-aba169232063_0",
+    "name": "★ Specialist Gloves | Sunburst (Factory New)",
+    "weapon": "Specialist Gloves",
+    "pattern": "Sunburst"
+  },
+  {
+    "id": "skin-6977cd7028dd_0",
+    "name": "★ Specialist Gloves | Big Swell (Factory New)",
+    "weapon": "Specialist Gloves",
+    "pattern": "Big Swell"
+  },
+  {
+    "id": "skin-fabc9079a914_0",
+    "name": "★ Specialist Gloves | Forest DDPAT (Factory New)",
+    "weapon": "Specialist Gloves",
+    "pattern": "Forest DDPAT"
+  },
+  {
+    "id": "skin-844038d20265_0",
+    "name": "★ Specialist Gloves | Emerald Web (Factory New)",
+    "weapon": "Specialist Gloves",
+    "pattern": "Emerald Web"
+  },
+  {
+    "id": "skin-25bbf8e641c1_0",
+    "name": "★ Specialist Gloves | Fade (Factory New)",
+    "weapon": "Specialist Gloves",
+    "pattern": "Fade"
+  },
+  {
+    "id": "skin-b98ee789cd59_0",
+    "name": "★ Specialist Gloves | Field Agent (Factory New)",
+    "weapon": "Specialist Gloves",
+    "pattern": "Field Agent"
+  },
+  {
+    "id": "skin-b6c2f9e4afaa_0",
+    "name": "★ Specialist Gloves | Buckshot (Factory New)",
+    "weapon": "Specialist Gloves",
+    "pattern": "Buckshot"
+  },
+  {
+    "id": "skin-5766610447f3_0",
+    "name": "★ Specialist Gloves | Crimson Kimono (Factory New)",
+    "weapon": "Specialist Gloves",
+    "pattern": "Crimson Kimono"
+  },
+  {
+    "id": "skin-cc333ec05de7_0",
+    "name": "★ Specialist Gloves | Marble Fade (Factory New)",
+    "weapon": "Specialist Gloves",
+    "pattern": "Marble Fade"
+  },
+  {
+    "id": "skin-d0749a0d812b_0",
+    "name": "★ Specialist Gloves | Foundation (Factory New)",
+    "weapon": "Specialist Gloves",
+    "pattern": "Foundation"
+  },
+  {
+    "id": "skin-fa577b9fd717_0",
+    "name": "★ Specialist Gloves | Lt. Commander (Factory New)",
+    "weapon": "Specialist Gloves",
+    "pattern": "Lt. Commander"
+  },
+  {
+    "id": "skin-be400920aea9_0",
+    "name": "★ Specialist Gloves | Tiger Strike (Factory New)",
+    "weapon": "Specialist Gloves",
+    "pattern": "Tiger Strike"
+  },
+  {
+    "id": "skin-560640de154c_0",
+    "name": "★ Specialist Gloves | Crimson Web (Factory New)",
+    "weapon": "Specialist Gloves",
+    "pattern": "Crimson Web"
+  },
+  {
+    "id": "skin-3b7b8a6e12a6_0",
+    "name": "★ Specialist Gloves | Mogul (Factory New)",
+    "weapon": "Specialist Gloves",
+    "pattern": "Mogul"
+  },
+  {
+    "id": "skin-0f6327fef452_0",
+    "name": "★ Sport Gloves | Violet Beadwork (Factory New)",
+    "weapon": "Sport Gloves",
+    "pattern": "Violet Beadwork"
+  },
+  {
+    "id": "skin-c747da872a60_0",
+    "name": "★ Sport Gloves | Frosty (Factory New)",
+    "weapon": "Sport Gloves",
+    "pattern": "Frosty"
+  },
+  {
+    "id": "skin-4a3cb425ea4e_0",
+    "name": "★ Sport Gloves | Blaze (Factory New)",
+    "weapon": "Sport Gloves",
+    "pattern": "Blaze"
+  },
+  {
+    "id": "skin-1cd6adc6787e_0",
+    "name": "★ Sport Gloves | Creme Pinstripe (Factory New)",
+    "weapon": "Sport Gloves",
+    "pattern": "Creme Pinstripe"
+  },
+  {
+    "id": "skin-01ecc031f210_0",
+    "name": "★ Sport Gloves | Red Racer (Factory New)",
+    "weapon": "Sport Gloves",
+    "pattern": "Red Racer"
+  },
+  {
+    "id": "skin-635fbb080d7c_0",
+    "name": "★ Sport Gloves | Ultra Violent (Factory New)",
+    "weapon": "Sport Gloves",
+    "pattern": "Ultra Violent"
+  },
+  {
+    "id": "skin-9ff0ea2301d4_0",
+    "name": "★ Sport Gloves | Occult (Factory New)",
+    "weapon": "Sport Gloves",
+    "pattern": "Occult"
+  },
+  {
+    "id": "skin-b06ecb36172b_0",
+    "name": "★ Sport Gloves | Omega (Factory New)",
+    "weapon": "Sport Gloves",
+    "pattern": "Omega"
+  },
+  {
+    "id": "skin-c1ae7186f829_0",
+    "name": "★ Sport Gloves | Vice (Factory New)",
+    "weapon": "Sport Gloves",
+    "pattern": "Vice"
+  },
+  {
+    "id": "skin-b05ee2bf4f0d_0",
+    "name": "★ Sport Gloves | Hedge Maze (Factory New)",
+    "weapon": "Sport Gloves",
+    "pattern": "Hedge Maze"
+  },
+  {
+    "id": "skin-35e39e9a94b1_0",
+    "name": "★ Sport Gloves | Scarlet Shamagh (Factory New)",
+    "weapon": "Sport Gloves",
+    "pattern": "Scarlet Shamagh"
+  },
+  {
+    "id": "skin-b75169b00be8_0",
+    "name": "★ Sport Gloves | Big Game (Factory New)",
+    "weapon": "Sport Gloves",
+    "pattern": "Big Game"
+  },
+  {
+    "id": "skin-9918998292c5_0",
+    "name": "★ Sport Gloves | Nocts (Factory New)",
+    "weapon": "Sport Gloves",
+    "pattern": "Nocts"
+  },
+  {
+    "id": "skin-562a47f22d9c_0",
+    "name": "★ Sport Gloves | Superconductor (Factory New)",
+    "weapon": "Sport Gloves",
+    "pattern": "Superconductor"
+  },
+  {
+    "id": "skin-96fe89fd41f9_0",
+    "name": "★ Sport Gloves | Arid (Factory New)",
+    "weapon": "Sport Gloves",
+    "pattern": "Arid"
+  },
+  {
+    "id": "skin-e2344261c5cb_0",
+    "name": "★ Sport Gloves | Amphibious (Factory New)",
+    "weapon": "Sport Gloves",
+    "pattern": "Amphibious"
+  },
+  {
+    "id": "skin-24bd5ece81d7_0",
+    "name": "★ Sport Gloves | Bronze Morph (Factory New)",
+    "weapon": "Sport Gloves",
+    "pattern": "Bronze Morph"
+  },
+  {
+    "id": "skin-e506270deff6_0",
+    "name": "★ Sport Gloves | Pandora's Box (Factory New)",
+    "weapon": "Sport Gloves",
+    "pattern": "Pandora's Box"
+  },
+  {
+    "id": "skin-41eeda7bb735_0",
+    "name": "★ Sport Gloves | Slingshot (Factory New)",
+    "weapon": "Sport Gloves",
+    "pattern": "Slingshot"
+  },
+  {
+    "id": "skin-c9241d03e33b_0",
+    "name": "★ Bloodhound Gloves | Charred (Factory New)",
+    "weapon": "Bloodhound Gloves",
+    "pattern": "Charred"
+  },
+  {
+    "id": "skin-cd619968abb9_0",
+    "name": "★ Bloodhound Gloves | Guerrilla (Factory New)",
+    "weapon": "Bloodhound Gloves",
+    "pattern": "Guerrilla"
+  },
+  {
+    "id": "skin-4e17d497a43e_0",
+    "name": "★ Bloodhound Gloves | Bronzed (Factory New)",
+    "weapon": "Bloodhound Gloves",
+    "pattern": "Bronzed"
+  },
+  {
+    "id": "skin-de7d4238a5c9_0",
+    "name": "★ Bloodhound Gloves | Snakebite (Factory New)",
+    "weapon": "Bloodhound Gloves",
+    "pattern": "Snakebite"
+  },
+  {
+    "id": "skin-a371f5d8dddc_0",
+    "name": "★ Broken Fang Gloves | Needle Point (Factory New)",
+    "weapon": "Broken Fang Gloves",
+    "pattern": "Needle Point"
+  },
+  {
+    "id": "skin-82516a2fa315_0",
+    "name": "★ Broken Fang Gloves | Jade (Factory New)",
+    "weapon": "Broken Fang Gloves",
+    "pattern": "Jade"
+  },
+  {
+    "id": "skin-ac0c22b15c7c_0",
+    "name": "★ Broken Fang Gloves | Yellow-banded (Factory New)",
+    "weapon": "Broken Fang Gloves",
+    "pattern": "Yellow-banded"
+  },
+  {
+    "id": "skin-27555a08b61e_0",
+    "name": "★ Broken Fang Gloves | Unhinged (Factory New)",
+    "weapon": "Broken Fang Gloves",
+    "pattern": "Unhinged"
+  },
+  {
+    "id": "skin-76266354fa03_0",
+    "name": "★ Hydra Gloves | Emerald (Factory New)",
+    "weapon": "Hydra Gloves",
+    "pattern": "Emerald"
+  },
+  {
+    "id": "skin-e8fa9ecb2fbe_0",
+    "name": "★ Hydra Gloves | Case Hardened (Factory New)",
+    "weapon": "Hydra Gloves",
+    "pattern": "Case Hardened"
+  },
+  {
+    "id": "skin-530add68f13a_0",
+    "name": "★ Hydra Gloves | Mangrove (Factory New)",
+    "weapon": "Hydra Gloves",
+    "pattern": "Mangrove"
+  },
+  {
+    "id": "skin-fb73d424e4dd_0",
+    "name": "★ Hydra Gloves | Rattler (Factory New)",
+    "weapon": "Hydra Gloves",
+    "pattern": "Rattler"
+  },
+  {
+    "id": "skin-6370d1af59f7_0",
+    "name": "AK-47 | AUTOEXEC (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "AUTOEXEC"
+  },
+  {
+    "id": "skin-6370d1af59f7_0_so",
+    "name": "Souvenir AK-47 | AUTOEXEC (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "AUTOEXEC"
+  },
+  {
+    "id": "skin-f64cdaac0b90_0",
+    "name": "AK-47 | Crane Flight (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Crane Flight"
+  },
+  {
+    "id": "skin-f64cdaac0b90_0_st",
+    "name": "StatTrak™ AK-47 | Crane Flight (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Crane Flight"
+  },
+  {
+    "id": "skin-f64cdaac0b90_0_so",
+    "name": "Souvenir AK-47 | Crane Flight (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Crane Flight"
+  },
+  {
+    "id": "skin-4c2e3face5fd_0",
+    "name": "AK-47 | Searing Rage (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Searing Rage"
+  },
+  {
+    "id": "skin-4c2e3face5fd_0_st",
+    "name": "StatTrak™ AK-47 | Searing Rage (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Searing Rage"
+  },
+  {
+    "id": "skin-4c2e3face5fd_0_so",
+    "name": "Souvenir AK-47 | Searing Rage (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Searing Rage"
+  },
+  {
+    "id": "skin-651edfe9a99a_0",
+    "name": "AK-47 | Consequence of the Jinn (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Consequence of the Jinn"
+  },
+  {
+    "id": "skin-651edfe9a99a_0_so",
+    "name": "Souvenir AK-47 | Consequence of the Jinn (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Consequence of the Jinn"
+  },
+  {
+    "id": "skin-4608abab8351_0",
+    "name": "AK-47 | The Oligarch (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "The Oligarch"
+  },
+  {
+    "id": "skin-4608abab8351_0_st",
+    "name": "StatTrak™ AK-47 | The Oligarch (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "The Oligarch"
+  },
+  {
+    "id": "skin-4608abab8351_0_so",
+    "name": "Souvenir AK-47 | The Oligarch (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "The Oligarch"
+  },
+  {
+    "id": "skin-ad56dc47a4c4_0",
+    "name": "AK-47 | The Outsiders (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "The Outsiders"
+  },
+  {
+    "id": "skin-ad56dc47a4c4_0_st",
+    "name": "StatTrak™ AK-47 | The Outsiders (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "The Outsiders"
+  },
+  {
+    "id": "skin-ad56dc47a4c4_0_so",
+    "name": "Souvenir AK-47 | The Outsiders (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "The Outsiders"
+  },
+  {
+    "id": "skin-82dc98e09ba6_0",
+    "name": "AK-47 | Inheritance (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Inheritance"
+  },
+  {
+    "id": "skin-82dc98e09ba6_0_st",
+    "name": "StatTrak™ AK-47 | Inheritance (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Inheritance"
+  },
+  {
+    "id": "skin-82dc98e09ba6_0_so",
+    "name": "Souvenir AK-47 | Inheritance (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Inheritance"
+  },
+  {
+    "id": "skin-cde9a27f0dd5_0",
+    "name": "AK-47 | Hydroponic (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Hydroponic"
+  },
+  {
+    "id": "skin-cde9a27f0dd5_0_so",
+    "name": "Souvenir AK-47 | Hydroponic (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Hydroponic"
+  },
+  {
+    "id": "skin-2a8ebacc14e8_0",
+    "name": "AK-47 | Cartel (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Cartel"
+  },
+  {
+    "id": "skin-2a8ebacc14e8_0_st",
+    "name": "StatTrak™ AK-47 | Cartel (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Cartel"
+  },
+  {
+    "id": "skin-2a8ebacc14e8_0_so",
+    "name": "Souvenir AK-47 | Cartel (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Cartel"
+  },
+  {
+    "id": "skin-5fd3ee42a6c4_0",
+    "name": "AK-47 | Case Hardened (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Case Hardened"
+  },
+  {
+    "id": "skin-5fd3ee42a6c4_0_st",
+    "name": "StatTrak™ AK-47 | Case Hardened (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Case Hardened"
+  },
+  {
+    "id": "skin-5fd3ee42a6c4_0_so",
+    "name": "Souvenir AK-47 | Case Hardened (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Case Hardened"
+  },
+  {
+    "id": "skin-45686ca4a063_0",
+    "name": "AK-47 | Phantom Disruptor (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Phantom Disruptor"
+  },
+  {
+    "id": "skin-45686ca4a063_0_st",
+    "name": "StatTrak™ AK-47 | Phantom Disruptor (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Phantom Disruptor"
+  },
+  {
+    "id": "skin-45686ca4a063_0_so",
+    "name": "Souvenir AK-47 | Phantom Disruptor (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Phantom Disruptor"
+  },
+  {
+    "id": "skin-1a5e885d9d28_0",
+    "name": "AK-47 | Neon Revolution (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Neon Revolution"
+  },
+  {
+    "id": "skin-1a5e885d9d28_0_st",
+    "name": "StatTrak™ AK-47 | Neon Revolution (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Neon Revolution"
+  },
+  {
+    "id": "skin-1a5e885d9d28_0_so",
+    "name": "Souvenir AK-47 | Neon Revolution (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Neon Revolution"
+  },
+  {
+    "id": "skin-dfd42a079f44_0",
+    "name": "AK-47 | Legion of Anubis (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Legion of Anubis"
+  },
+  {
+    "id": "skin-dfd42a079f44_0_st",
+    "name": "StatTrak™ AK-47 | Legion of Anubis (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Legion of Anubis"
+  },
+  {
+    "id": "skin-dfd42a079f44_0_so",
+    "name": "Souvenir AK-47 | Legion of Anubis (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Legion of Anubis"
+  },
+  {
+    "id": "skin-09205674e246_0",
+    "name": "AK-47 | Asiimov (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Asiimov"
+  },
+  {
+    "id": "skin-09205674e246_0_st",
+    "name": "StatTrak™ AK-47 | Asiimov (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Asiimov"
+  },
+  {
+    "id": "skin-09205674e246_0_so",
+    "name": "Souvenir AK-47 | Asiimov (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Asiimov"
+  },
+  {
+    "id": "skin-9a7c16468868_0",
+    "name": "AK-47 | Uncharted (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Uncharted"
+  },
+  {
+    "id": "skin-9a7c16468868_0_st",
+    "name": "StatTrak™ AK-47 | Uncharted (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Uncharted"
+  },
+  {
+    "id": "skin-9a7c16468868_0_so",
+    "name": "Souvenir AK-47 | Uncharted (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Uncharted"
+  },
+  {
+    "id": "skin-f10cd3871578_0",
+    "name": "AK-47 | Ice Coaled (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Ice Coaled"
+  },
+  {
+    "id": "skin-f10cd3871578_0_st",
+    "name": "StatTrak™ AK-47 | Ice Coaled (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Ice Coaled"
+  },
+  {
+    "id": "skin-f10cd3871578_0_so",
+    "name": "Souvenir AK-47 | Ice Coaled (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Ice Coaled"
+  },
+  {
+    "id": "skin-0ffd6029f447_0",
+    "name": "AK-47 | Aquamarine Revenge (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Aquamarine Revenge"
+  },
+  {
+    "id": "skin-0ffd6029f447_0_st",
+    "name": "StatTrak™ AK-47 | Aquamarine Revenge (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Aquamarine Revenge"
+  },
+  {
+    "id": "skin-0ffd6029f447_0_so",
+    "name": "Souvenir AK-47 | Aquamarine Revenge (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Aquamarine Revenge"
+  },
+  {
+    "id": "skin-ea4e27f0cd16_0",
+    "name": "AK-47 | Elite Build (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Elite Build"
+  },
+  {
+    "id": "skin-ea4e27f0cd16_0_st",
+    "name": "StatTrak™ AK-47 | Elite Build (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Elite Build"
+  },
+  {
+    "id": "skin-ea4e27f0cd16_0_so",
+    "name": "Souvenir AK-47 | Elite Build (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Elite Build"
+  },
+  {
+    "id": "skin-405f5570d1f6_0",
+    "name": "AK-47 | Nightwish (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Nightwish"
+  },
+  {
+    "id": "skin-405f5570d1f6_0_st",
+    "name": "StatTrak™ AK-47 | Nightwish (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Nightwish"
+  },
+  {
+    "id": "skin-405f5570d1f6_0_so",
+    "name": "Souvenir AK-47 | Nightwish (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Nightwish"
+  },
+  {
+    "id": "skin-28b915dc6c9c_0",
+    "name": "AK-47 | Point Disarray (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Point Disarray"
+  },
+  {
+    "id": "skin-28b915dc6c9c_0_st",
+    "name": "StatTrak™ AK-47 | Point Disarray (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Point Disarray"
+  },
+  {
+    "id": "skin-28b915dc6c9c_0_so",
+    "name": "Souvenir AK-47 | Point Disarray (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Point Disarray"
+  },
+  {
+    "id": "skin-b14c9f234bc5_0",
+    "name": "AK-47 | Vulcan (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Vulcan"
+  },
+  {
+    "id": "skin-b14c9f234bc5_0_st",
+    "name": "StatTrak™ AK-47 | Vulcan (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Vulcan"
+  },
+  {
+    "id": "skin-b14c9f234bc5_0_so",
+    "name": "Souvenir AK-47 | Vulcan (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Vulcan"
+  },
+  {
+    "id": "skin-1e9f98a04b79_0",
+    "name": "AK-47 | Frontside Misty (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Frontside Misty"
+  },
+  {
+    "id": "skin-1e9f98a04b79_0_st",
+    "name": "StatTrak™ AK-47 | Frontside Misty (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Frontside Misty"
+  },
+  {
+    "id": "skin-1e9f98a04b79_0_so",
+    "name": "Souvenir AK-47 | Frontside Misty (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Frontside Misty"
+  },
+  {
+    "id": "skin-1f95db2031e4_0",
+    "name": "AK-47 | Head Shot (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Head Shot"
+  },
+  {
+    "id": "skin-1f95db2031e4_0_st",
+    "name": "StatTrak™ AK-47 | Head Shot (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Head Shot"
+  },
+  {
+    "id": "skin-1f95db2031e4_0_so",
+    "name": "Souvenir AK-47 | Head Shot (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Head Shot"
+  },
+  {
+    "id": "skin-921a5a81c48a_0",
+    "name": "AK-47 | Wild Lotus (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Wild Lotus"
+  },
+  {
+    "id": "skin-921a5a81c48a_0_so",
+    "name": "Souvenir AK-47 | Wild Lotus (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Wild Lotus"
+  },
+  {
+    "id": "skin-2faa35fd1c44_0",
+    "name": "AK-47 | Panthera onca (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Panthera onca"
+  },
+  {
+    "id": "skin-2faa35fd1c44_0_so",
+    "name": "Souvenir AK-47 | Panthera onca (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Panthera onca"
+  },
+  {
+    "id": "skin-74e670c4b279_0",
+    "name": "AK-47 | Neon Rider (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Neon Rider"
+  },
+  {
+    "id": "skin-74e670c4b279_0_st",
+    "name": "StatTrak™ AK-47 | Neon Rider (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Neon Rider"
+  },
+  {
+    "id": "skin-74e670c4b279_0_so",
+    "name": "Souvenir AK-47 | Neon Rider (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Neon Rider"
+  },
+  {
+    "id": "skin-354b68a4149b_0",
+    "name": "AK-47 | X-Ray (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "X-Ray"
+  },
+  {
+    "id": "skin-354b68a4149b_0_so",
+    "name": "Souvenir AK-47 | X-Ray (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "X-Ray"
+  },
+  {
+    "id": "skin-2599a8720f89_0",
+    "name": "AK-47 | Fire Serpent (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Fire Serpent"
+  },
+  {
+    "id": "skin-2599a8720f89_0_st",
+    "name": "StatTrak™ AK-47 | Fire Serpent (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Fire Serpent"
+  },
+  {
+    "id": "skin-2599a8720f89_0_so",
+    "name": "Souvenir AK-47 | Fire Serpent (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Fire Serpent"
+  },
+  {
+    "id": "skin-9527d46c449f_0",
+    "name": "AK-47 | Crossfade (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Crossfade"
+  },
+  {
+    "id": "skin-9527d46c449f_0_so",
+    "name": "Souvenir AK-47 | Crossfade (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Crossfade"
+  },
+  {
+    "id": "skin-37e8f87eff72_0",
+    "name": "AK-47 | First Class (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "First Class"
+  },
+  {
+    "id": "skin-37e8f87eff72_0_so",
+    "name": "Souvenir AK-47 | First Class (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "First Class"
+  },
+  {
+    "id": "skin-16430ed7568b_0",
+    "name": "AK-47 | B the Monster (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "B the Monster"
+  },
+  {
+    "id": "skin-16430ed7568b_0_so",
+    "name": "Souvenir AK-47 | B the Monster (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "B the Monster"
+  },
+  {
+    "id": "skin-0827f8a09022_0",
+    "name": "AK-47 | Jaguar (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Jaguar"
+  },
+  {
+    "id": "skin-0827f8a09022_0_st",
+    "name": "StatTrak™ AK-47 | Jaguar (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Jaguar"
+  },
+  {
+    "id": "skin-0827f8a09022_0_so",
+    "name": "Souvenir AK-47 | Jaguar (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Jaguar"
+  },
+  {
+    "id": "skin-08d8e5941dfe_0",
+    "name": "AK-47 | Emerald Pinstripe (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Emerald Pinstripe"
+  },
+  {
+    "id": "skin-08d8e5941dfe_0_so",
+    "name": "Souvenir AK-47 | Emerald Pinstripe (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Emerald Pinstripe"
+  },
+  {
+    "id": "skin-ee1ab67b6434_0",
+    "name": "AK-47 | Wasteland Rebel (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Wasteland Rebel"
+  },
+  {
+    "id": "skin-ee1ab67b6434_0_st",
+    "name": "StatTrak™ AK-47 | Wasteland Rebel (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Wasteland Rebel"
+  },
+  {
+    "id": "skin-ee1ab67b6434_0_so",
+    "name": "Souvenir AK-47 | Wasteland Rebel (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Wasteland Rebel"
+  },
+  {
+    "id": "skin-2e785b354884_0",
+    "name": "AK-47 | Jet Set (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Jet Set"
+  },
+  {
+    "id": "skin-2e785b354884_0_so",
+    "name": "Souvenir AK-47 | Jet Set (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Jet Set"
+  },
+  {
+    "id": "skin-96efe50cceb6_0",
+    "name": "AK-47 | Leet Museo (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Leet Museo"
+  },
+  {
+    "id": "skin-96efe50cceb6_0_st",
+    "name": "StatTrak™ AK-47 | Leet Museo (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Leet Museo"
+  },
+  {
+    "id": "skin-96efe50cceb6_0_so",
+    "name": "Souvenir AK-47 | Leet Museo (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Leet Museo"
+  },
+  {
+    "id": "skin-ba052cf18c66_0",
+    "name": "AK-47 | Bloodsport (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Bloodsport"
+  },
+  {
+    "id": "skin-ba052cf18c66_0_st",
+    "name": "StatTrak™ AK-47 | Bloodsport (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Bloodsport"
+  },
+  {
+    "id": "skin-ba052cf18c66_0_so",
+    "name": "Souvenir AK-47 | Bloodsport (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Bloodsport"
+  },
+  {
+    "id": "skin-1b3ca668024e_0",
+    "name": "AK-47 | The Empress (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "The Empress"
+  },
+  {
+    "id": "skin-1b3ca668024e_0_st",
+    "name": "StatTrak™ AK-47 | The Empress (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "The Empress"
+  },
+  {
+    "id": "skin-1b3ca668024e_0_so",
+    "name": "Souvenir AK-47 | The Empress (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "The Empress"
+  },
+  {
+    "id": "skin-58267df1cb9f_0",
+    "name": "AK-47 | Gold Arabesque (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Gold Arabesque"
+  },
+  {
+    "id": "skin-58267df1cb9f_0_so",
+    "name": "Souvenir AK-47 | Gold Arabesque (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Gold Arabesque"
+  },
+  {
+    "id": "skin-fbda3c593717_0",
+    "name": "AK-47 | Rat Rod (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Rat Rod"
+  },
+  {
+    "id": "skin-fbda3c593717_0_st",
+    "name": "StatTrak™ AK-47 | Rat Rod (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Rat Rod"
+  },
+  {
+    "id": "skin-fbda3c593717_0_so",
+    "name": "Souvenir AK-47 | Rat Rod (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Rat Rod"
+  },
+  {
+    "id": "skin-48e1c7c5df5e_0",
+    "name": "AK-47 | Slate (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Slate"
+  },
+  {
+    "id": "skin-48e1c7c5df5e_0_st",
+    "name": "StatTrak™ AK-47 | Slate (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Slate"
+  },
+  {
+    "id": "skin-48e1c7c5df5e_0_so",
+    "name": "Souvenir AK-47 | Slate (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Slate"
+  },
+  {
+    "id": "skin-80cb7aad6895_0",
+    "name": "AK-47 | Steel Delta (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Steel Delta"
+  },
+  {
+    "id": "skin-80cb7aad6895_0_so",
+    "name": "Souvenir AK-47 | Steel Delta (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Steel Delta"
+  },
+  {
+    "id": "skin-8f7564b8b3eb_0",
+    "name": "AK-47 | Fuel Injector (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Fuel Injector"
+  },
+  {
+    "id": "skin-8f7564b8b3eb_0_st",
+    "name": "StatTrak™ AK-47 | Fuel Injector (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Fuel Injector"
+  },
+  {
+    "id": "skin-8f7564b8b3eb_0_so",
+    "name": "Souvenir AK-47 | Fuel Injector (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Fuel Injector"
+  },
+  {
+    "id": "skin-b54386e7c78c_0",
+    "name": "AK-47 | Orbit Mk01 (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Orbit Mk01"
+  },
+  {
+    "id": "skin-b54386e7c78c_0_st",
+    "name": "StatTrak™ AK-47 | Orbit Mk01 (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Orbit Mk01"
+  },
+  {
+    "id": "skin-b54386e7c78c_0_so",
+    "name": "Souvenir AK-47 | Orbit Mk01 (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Orbit Mk01"
+  },
+  {
+    "id": "skin-9197715f9f3f_0",
+    "name": "AK-47 | Aphrodite (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Aphrodite"
+  },
+  {
+    "id": "skin-9197715f9f3f_0_so",
+    "name": "Souvenir AK-47 | Aphrodite (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Aphrodite"
+  },
+  {
+    "id": "skin-81d44fd69bbd_0",
+    "name": "AK-47 | Olive Polycam (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Olive Polycam"
+  },
+  {
+    "id": "skin-81d44fd69bbd_0_so",
+    "name": "Souvenir AK-47 | Olive Polycam (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Olive Polycam"
+  },
+  {
+    "id": "skin-1970fa831101_0",
+    "name": "AK-47 | Blue Laminate (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Blue Laminate"
+  },
+  {
+    "id": "skin-1970fa831101_0_st",
+    "name": "StatTrak™ AK-47 | Blue Laminate (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Blue Laminate"
+  },
+  {
+    "id": "skin-1970fa831101_0_so",
+    "name": "Souvenir AK-47 | Blue Laminate (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Blue Laminate"
+  },
+  {
+    "id": "skin-24736fc09703_0",
+    "name": "AK-47 | Black Laminate (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Black Laminate"
+  },
+  {
+    "id": "skin-24736fc09703_0_so",
+    "name": "Souvenir AK-47 | Black Laminate (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Black Laminate"
+  },
+  {
+    "id": "skin-f4a679a04e0b_0",
+    "name": "AK-47 | Green Laminate (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Green Laminate"
+  },
+  {
+    "id": "skin-f4a679a04e0b_0_so",
+    "name": "Souvenir AK-47 | Green Laminate (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Green Laminate"
+  },
+  {
+    "id": "skin-c9d3fc33bc01_0",
+    "name": "AK-47 | Red Laminate (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Red Laminate"
+  },
+  {
+    "id": "skin-c9d3fc33bc01_0_st",
+    "name": "StatTrak™ AK-47 | Red Laminate (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Red Laminate"
+  },
+  {
+    "id": "skin-c9d3fc33bc01_0_so",
+    "name": "Souvenir AK-47 | Red Laminate (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Red Laminate"
+  },
+  {
+    "id": "skin-d721d2a6a01c_0",
+    "name": "AK-47 | Safety Net (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Safety Net"
+  },
+  {
+    "id": "skin-d721d2a6a01c_0_so",
+    "name": "Souvenir AK-47 | Safety Net (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Safety Net"
+  },
+  {
+    "id": "skin-bce540e2b4f3_0",
+    "name": "AK-47 | Baroque Purple (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Baroque Purple"
+  },
+  {
+    "id": "skin-bce540e2b4f3_0_so",
+    "name": "Souvenir AK-47 | Baroque Purple (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Baroque Purple"
+  },
+  {
+    "id": "skin-181c7ea71c0b_0",
+    "name": "AK-47 | Nouveau Rouge (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Nouveau Rouge"
+  },
+  {
+    "id": "skin-181c7ea71c0b_0_so",
+    "name": "Souvenir AK-47 | Nouveau Rouge (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Nouveau Rouge"
+  },
+  {
+    "id": "skin-a92d1a70ebc1_0",
+    "name": "AK-47 | Breakthrough (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Breakthrough"
+  },
+  {
+    "id": "skin-a92d1a70ebc1_0_so",
+    "name": "Souvenir AK-47 | Breakthrough (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Breakthrough"
+  },
+  {
+    "id": "skin-dba8faaa2d7e_0",
+    "name": "AK-47 | Midnight Laminate (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Midnight Laminate"
+  },
+  {
+    "id": "skin-dba8faaa2d7e_0_so",
+    "name": "Souvenir AK-47 | Midnight Laminate (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Midnight Laminate"
+  },
+  {
+    "id": "skin-e027a11f0d46_0",
+    "name": "AK-47 | Wintergreen (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Wintergreen"
+  },
+  {
+    "id": "skin-e027a11f0d46_0_so",
+    "name": "Souvenir AK-47 | Wintergreen (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Wintergreen"
+  },
+  {
+    "id": "skin-cdb08bfe13d3_0",
+    "name": "AK-47 | VariCamo Grey (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "VariCamo Grey"
+  },
+  {
+    "id": "skin-cdb08bfe13d3_0_so",
+    "name": "Souvenir AK-47 | VariCamo Grey (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "VariCamo Grey"
+  },
+  {
+    "id": "skin-430436880a99_0",
+    "name": "AK-47 | Safari Mesh (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Safari Mesh"
+  },
+  {
+    "id": "skin-430436880a99_0_so",
+    "name": "Souvenir AK-47 | Safari Mesh (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Safari Mesh"
+  },
+  {
+    "id": "skin-7bf3e9d7c372_0",
+    "name": "AK-47 | Jungle Spray (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Jungle Spray"
+  },
+  {
+    "id": "skin-7bf3e9d7c372_0_so",
+    "name": "Souvenir AK-47 | Jungle Spray (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Jungle Spray"
+  },
+  {
+    "id": "skin-af287037575b_0",
+    "name": "AK-47 | Predator (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Predator"
+  },
+  {
+    "id": "skin-af287037575b_0_so",
+    "name": "Souvenir AK-47 | Predator (Factory New)",
+    "weapon": "AK-47",
+    "pattern": "Predator"
+  },
+  {
+    "id": "skin-dfbb0ed38678_0",
+    "name": "AUG | Amber Fade (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Amber Fade"
+  },
+  {
+    "id": "skin-dfbb0ed38678_0_so",
+    "name": "Souvenir AUG | Amber Fade (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Amber Fade"
+  },
+  {
+    "id": "skin-29ac998e7985_0",
+    "name": "AUG | Death by Puppy (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Death by Puppy"
+  },
+  {
+    "id": "skin-29ac998e7985_0_st",
+    "name": "StatTrak™ AUG | Death by Puppy (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Death by Puppy"
+  },
+  {
+    "id": "skin-29ac998e7985_0_so",
+    "name": "Souvenir AUG | Death by Puppy (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Death by Puppy"
+  },
+  {
+    "id": "skin-ea3ddb4cfeb4_0",
+    "name": "AUG | Ricochet (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Ricochet"
+  },
+  {
+    "id": "skin-ea3ddb4cfeb4_0_st",
+    "name": "StatTrak™ AUG | Ricochet (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Ricochet"
+  },
+  {
+    "id": "skin-ea3ddb4cfeb4_0_so",
+    "name": "Souvenir AUG | Ricochet (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Ricochet"
+  },
+  {
+    "id": "skin-05b6726350df_0",
+    "name": "AUG | Midnight Lily (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Midnight Lily"
+  },
+  {
+    "id": "skin-05b6726350df_0_so",
+    "name": "Souvenir AUG | Midnight Lily (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Midnight Lily"
+  },
+  {
+    "id": "skin-8b56130194c8_0",
+    "name": "AUG | Random Access (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Random Access"
+  },
+  {
+    "id": "skin-8b56130194c8_0_so",
+    "name": "Souvenir AUG | Random Access (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Random Access"
+  },
+  {
+    "id": "skin-06a633fd8293_0",
+    "name": "AUG | Surveillance (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Surveillance"
+  },
+  {
+    "id": "skin-06a633fd8293_0_so",
+    "name": "Souvenir AUG | Surveillance (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Surveillance"
+  },
+  {
+    "id": "skin-07b30f648b35_0",
+    "name": "AUG | Carved Jade (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Carved Jade"
+  },
+  {
+    "id": "skin-07b30f648b35_0_so",
+    "name": "Souvenir AUG | Carved Jade (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Carved Jade"
+  },
+  {
+    "id": "skin-24b4ae2fefde_0",
+    "name": "AUG | Flame Jörmungandr (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Flame Jörmungandr"
+  },
+  {
+    "id": "skin-24b4ae2fefde_0_so",
+    "name": "Souvenir AUG | Flame Jörmungandr (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Flame Jörmungandr"
+  },
+  {
+    "id": "skin-9d918c84051e_0",
+    "name": "AUG | Anodized Navy (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Anodized Navy"
+  },
+  {
+    "id": "skin-9d918c84051e_0_so",
+    "name": "Souvenir AUG | Anodized Navy (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Anodized Navy"
+  },
+  {
+    "id": "skin-25d91e72e4d5_0",
+    "name": "AUG | Hot Rod (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Hot Rod"
+  },
+  {
+    "id": "skin-25d91e72e4d5_0_so",
+    "name": "Souvenir AUG | Hot Rod (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Hot Rod"
+  },
+  {
+    "id": "skin-6305d7d593bd_0",
+    "name": "AUG | Steel Sentinel (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Steel Sentinel"
+  },
+  {
+    "id": "skin-6305d7d593bd_0_so",
+    "name": "Souvenir AUG | Steel Sentinel (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Steel Sentinel"
+  },
+  {
+    "id": "skin-898c79236bd1_0",
+    "name": "AUG | Signal Scanner (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Signal Scanner"
+  },
+  {
+    "id": "skin-898c79236bd1_0_so",
+    "name": "Souvenir AUG | Signal Scanner (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Signal Scanner"
+  },
+  {
+    "id": "skin-8c086e8406f0_0",
+    "name": "AUG | Lapis Lazuli (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Lapis Lazuli"
+  },
+  {
+    "id": "skin-8c086e8406f0_0_so",
+    "name": "Souvenir AUG | Lapis Lazuli (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Lapis Lazuli"
+  },
+  {
+    "id": "skin-f0c2d895b50d_0",
+    "name": "AUG | Luxe Trim (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Luxe Trim"
+  },
+  {
+    "id": "skin-f0c2d895b50d_0_st",
+    "name": "StatTrak™ AUG | Luxe Trim (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Luxe Trim"
+  },
+  {
+    "id": "skin-f0c2d895b50d_0_so",
+    "name": "Souvenir AUG | Luxe Trim (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Luxe Trim"
+  },
+  {
+    "id": "skin-ab9a15ef8110_0",
+    "name": "AUG | Trigger Discipline (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Trigger Discipline"
+  },
+  {
+    "id": "skin-ab9a15ef8110_0_st",
+    "name": "StatTrak™ AUG | Trigger Discipline (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Trigger Discipline"
+  },
+  {
+    "id": "skin-ab9a15ef8110_0_so",
+    "name": "Souvenir AUG | Trigger Discipline (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Trigger Discipline"
+  },
+  {
+    "id": "skin-6f4ba747e1a4_0",
+    "name": "AUG | Akihabara Accept (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Akihabara Accept"
+  },
+  {
+    "id": "skin-6f4ba747e1a4_0_so",
+    "name": "Souvenir AUG | Akihabara Accept (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Akihabara Accept"
+  },
+  {
+    "id": "skin-370dfd3911e0_0",
+    "name": "AUG | Chameleon (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Chameleon"
+  },
+  {
+    "id": "skin-370dfd3911e0_0_st",
+    "name": "StatTrak™ AUG | Chameleon (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Chameleon"
+  },
+  {
+    "id": "skin-370dfd3911e0_0_so",
+    "name": "Souvenir AUG | Chameleon (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Chameleon"
+  },
+  {
+    "id": "skin-4280698b46ee_0",
+    "name": "AUG | Momentum (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Momentum"
+  },
+  {
+    "id": "skin-4280698b46ee_0_st",
+    "name": "StatTrak™ AUG | Momentum (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Momentum"
+  },
+  {
+    "id": "skin-4280698b46ee_0_so",
+    "name": "Souvenir AUG | Momentum (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Momentum"
+  },
+  {
+    "id": "skin-9ecc088bd04a_0",
+    "name": "AUG | Triqua (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Triqua"
+  },
+  {
+    "id": "skin-9ecc088bd04a_0_st",
+    "name": "StatTrak™ AUG | Triqua (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Triqua"
+  },
+  {
+    "id": "skin-9ecc088bd04a_0_so",
+    "name": "Souvenir AUG | Triqua (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Triqua"
+  },
+  {
+    "id": "skin-421b4d58b3c3_0",
+    "name": "AUG | Torque (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Torque"
+  },
+  {
+    "id": "skin-421b4d58b3c3_0_st",
+    "name": "StatTrak™ AUG | Torque (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Torque"
+  },
+  {
+    "id": "skin-421b4d58b3c3_0_so",
+    "name": "Souvenir AUG | Torque (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Torque"
+  },
+  {
+    "id": "skin-cdca99fe25ed_0",
+    "name": "AUG | Fleet Flock (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Fleet Flock"
+  },
+  {
+    "id": "skin-cdca99fe25ed_0_st",
+    "name": "StatTrak™ AUG | Fleet Flock (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Fleet Flock"
+  },
+  {
+    "id": "skin-cdca99fe25ed_0_so",
+    "name": "Souvenir AUG | Fleet Flock (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Fleet Flock"
+  },
+  {
+    "id": "skin-11c6b11248f9_0",
+    "name": "AUG | Arctic Wolf (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Arctic Wolf"
+  },
+  {
+    "id": "skin-11c6b11248f9_0_st",
+    "name": "StatTrak™ AUG | Arctic Wolf (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Arctic Wolf"
+  },
+  {
+    "id": "skin-11c6b11248f9_0_so",
+    "name": "Souvenir AUG | Arctic Wolf (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Arctic Wolf"
+  },
+  {
+    "id": "skin-0e56be318449_0",
+    "name": "AUG | Eye of Zapems (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Eye of Zapems"
+  },
+  {
+    "id": "skin-0e56be318449_0_so",
+    "name": "Souvenir AUG | Eye of Zapems (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Eye of Zapems"
+  },
+  {
+    "id": "skin-d88fbf7ef8e1_0",
+    "name": "AUG | Aristocrat (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Aristocrat"
+  },
+  {
+    "id": "skin-d88fbf7ef8e1_0_st",
+    "name": "StatTrak™ AUG | Aristocrat (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Aristocrat"
+  },
+  {
+    "id": "skin-d88fbf7ef8e1_0_so",
+    "name": "Souvenir AUG | Aristocrat (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Aristocrat"
+  },
+  {
+    "id": "skin-90b7437c4266_0",
+    "name": "AUG | Plague (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Plague"
+  },
+  {
+    "id": "skin-90b7437c4266_0_st",
+    "name": "StatTrak™ AUG | Plague (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Plague"
+  },
+  {
+    "id": "skin-90b7437c4266_0_so",
+    "name": "Souvenir AUG | Plague (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Plague"
+  },
+  {
+    "id": "skin-a848a7d8862e_0",
+    "name": "AUG | Sand Storm (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Sand Storm"
+  },
+  {
+    "id": "skin-a848a7d8862e_0_so",
+    "name": "Souvenir AUG | Sand Storm (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Sand Storm"
+  },
+  {
+    "id": "skin-808553c51871_0",
+    "name": "AUG | Stymphalian (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Stymphalian"
+  },
+  {
+    "id": "skin-808553c51871_0_st",
+    "name": "StatTrak™ AUG | Stymphalian (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Stymphalian"
+  },
+  {
+    "id": "skin-808553c51871_0_so",
+    "name": "Souvenir AUG | Stymphalian (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Stymphalian"
+  },
+  {
+    "id": "skin-ba00fd57f9ef_0",
+    "name": "AUG | Syd Mead (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Syd Mead"
+  },
+  {
+    "id": "skin-ba00fd57f9ef_0_st",
+    "name": "StatTrak™ AUG | Syd Mead (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Syd Mead"
+  },
+  {
+    "id": "skin-ba00fd57f9ef_0_so",
+    "name": "Souvenir AUG | Syd Mead (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Syd Mead"
+  },
+  {
+    "id": "skin-42cc631beb8c_0",
+    "name": "AUG | Tom Cat (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Tom Cat"
+  },
+  {
+    "id": "skin-42cc631beb8c_0_st",
+    "name": "StatTrak™ AUG | Tom Cat (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Tom Cat"
+  },
+  {
+    "id": "skin-42cc631beb8c_0_so",
+    "name": "Souvenir AUG | Tom Cat (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Tom Cat"
+  },
+  {
+    "id": "skin-150eda31902a_0",
+    "name": "AUG | Lil' Pig (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Lil' Pig"
+  },
+  {
+    "id": "skin-150eda31902a_0_so",
+    "name": "Souvenir AUG | Lil' Pig (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Lil' Pig"
+  },
+  {
+    "id": "skin-95fae4f18169_0",
+    "name": "AUG | Amber Slipstream (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Amber Slipstream"
+  },
+  {
+    "id": "skin-95fae4f18169_0_st",
+    "name": "StatTrak™ AUG | Amber Slipstream (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Amber Slipstream"
+  },
+  {
+    "id": "skin-95fae4f18169_0_so",
+    "name": "Souvenir AUG | Amber Slipstream (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Amber Slipstream"
+  },
+  {
+    "id": "skin-54693187ad0f_0",
+    "name": "AUG | Spalted Wood (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Spalted Wood"
+  },
+  {
+    "id": "skin-54693187ad0f_0_so",
+    "name": "Souvenir AUG | Spalted Wood (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Spalted Wood"
+  },
+  {
+    "id": "skin-a169fd0b8b16_0",
+    "name": "AUG | Snake Pit (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Snake Pit"
+  },
+  {
+    "id": "skin-a169fd0b8b16_0_so",
+    "name": "Souvenir AUG | Snake Pit (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Snake Pit"
+  },
+  {
+    "id": "skin-b4a128e52d9e_0",
+    "name": "AUG | Wings (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Wings"
+  },
+  {
+    "id": "skin-b4a128e52d9e_0_st",
+    "name": "StatTrak™ AUG | Wings (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Wings"
+  },
+  {
+    "id": "skin-b4a128e52d9e_0_so",
+    "name": "Souvenir AUG | Wings (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Wings"
+  },
+  {
+    "id": "skin-5dea0b69d286_0",
+    "name": "AUG | Commando Company (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Commando Company"
+  },
+  {
+    "id": "skin-5dea0b69d286_0_so",
+    "name": "Souvenir AUG | Commando Company (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Commando Company"
+  },
+  {
+    "id": "skin-0ddb388d79ff_0",
+    "name": "AUG | Navy Murano (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Navy Murano"
+  },
+  {
+    "id": "skin-0ddb388d79ff_0_so",
+    "name": "Souvenir AUG | Navy Murano (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Navy Murano"
+  },
+  {
+    "id": "skin-571dcb1f6c86_0",
+    "name": "AUG | Bengal Tiger (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Bengal Tiger"
+  },
+  {
+    "id": "skin-571dcb1f6c86_0_st",
+    "name": "StatTrak™ AUG | Bengal Tiger (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Bengal Tiger"
+  },
+  {
+    "id": "skin-571dcb1f6c86_0_so",
+    "name": "Souvenir AUG | Bengal Tiger (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Bengal Tiger"
+  },
+  {
+    "id": "skin-b01bdbd2c238_0",
+    "name": "AUG | Contractor (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Contractor"
+  },
+  {
+    "id": "skin-b01bdbd2c238_0_so",
+    "name": "Souvenir AUG | Contractor (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Contractor"
+  },
+  {
+    "id": "skin-758678f3176d_0",
+    "name": "AUG | Colony (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Colony"
+  },
+  {
+    "id": "skin-758678f3176d_0_so",
+    "name": "Souvenir AUG | Colony (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Colony"
+  },
+  {
+    "id": "skin-3f6a1c06a5b1_0",
+    "name": "AUG | Storm (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Storm"
+  },
+  {
+    "id": "skin-3f6a1c06a5b1_0_so",
+    "name": "Souvenir AUG | Storm (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Storm"
+  },
+  {
+    "id": "skin-784a6c99447c_0",
+    "name": "AUG | Creep (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Creep"
+  },
+  {
+    "id": "skin-784a6c99447c_0_so",
+    "name": "Souvenir AUG | Creep (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Creep"
+  },
+  {
+    "id": "skin-bcf0f362fd01_0",
+    "name": "AUG | Daedalus (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Daedalus"
+  },
+  {
+    "id": "skin-bcf0f362fd01_0_so",
+    "name": "Souvenir AUG | Daedalus (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Daedalus"
+  },
+  {
+    "id": "skin-64d604ccd5cf_0",
+    "name": "AUG | Condemned (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Condemned"
+  },
+  {
+    "id": "skin-64d604ccd5cf_0_so",
+    "name": "Souvenir AUG | Condemned (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Condemned"
+  },
+  {
+    "id": "skin-5430f34eb2d8_0",
+    "name": "AUG | Sweeper (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Sweeper"
+  },
+  {
+    "id": "skin-5430f34eb2d8_0_so",
+    "name": "Souvenir AUG | Sweeper (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Sweeper"
+  },
+  {
+    "id": "skin-93c8fbff4fb5_0",
+    "name": "AUG | Radiation Hazard (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Radiation Hazard"
+  },
+  {
+    "id": "skin-93c8fbff4fb5_0_so",
+    "name": "Souvenir AUG | Radiation Hazard (Factory New)",
+    "weapon": "AUG",
+    "pattern": "Radiation Hazard"
+  },
+  {
+    "id": "skin-8fbcba8495ae_0",
+    "name": "AWP | Fade (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Fade"
+  },
+  {
+    "id": "skin-8fbcba8495ae_0_so",
+    "name": "Souvenir AWP | Fade (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Fade"
+  },
+  {
+    "id": "skin-860a0652d07a_0",
+    "name": "AWP | PAW (Factory New)",
+    "weapon": "AWP",
+    "pattern": "PAW"
+  },
+  {
+    "id": "skin-860a0652d07a_0_st",
+    "name": "StatTrak™ AWP | PAW (Factory New)",
+    "weapon": "AWP",
+    "pattern": "PAW"
+  },
+  {
+    "id": "skin-860a0652d07a_0_so",
+    "name": "Souvenir AWP | PAW (Factory New)",
+    "weapon": "AWP",
+    "pattern": "PAW"
+  },
+  {
+    "id": "skin-278adf18c50e_0",
+    "name": "AWP | Graphite (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Graphite"
+  },
+  {
+    "id": "skin-278adf18c50e_0_st",
+    "name": "StatTrak™ AWP | Graphite (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Graphite"
+  },
+  {
+    "id": "skin-278adf18c50e_0_so",
+    "name": "Souvenir AWP | Graphite (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Graphite"
+  },
+  {
+    "id": "skin-69390026d135_0",
+    "name": "AWP | Lightning Strike (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Lightning Strike"
+  },
+  {
+    "id": "skin-69390026d135_0_st",
+    "name": "StatTrak™ AWP | Lightning Strike (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Lightning Strike"
+  },
+  {
+    "id": "skin-69390026d135_0_so",
+    "name": "Souvenir AWP | Lightning Strike (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Lightning Strike"
+  },
+  {
+    "id": "skin-584e1dbd3391_0",
+    "name": "AWP | Silk Tiger (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Silk Tiger"
+  },
+  {
+    "id": "skin-584e1dbd3391_0_so",
+    "name": "Souvenir AWP | Silk Tiger (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Silk Tiger"
+  },
+  {
+    "id": "skin-c97e27944006_0",
+    "name": "AWP | Worm God (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Worm God"
+  },
+  {
+    "id": "skin-c97e27944006_0_st",
+    "name": "StatTrak™ AWP | Worm God (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Worm God"
+  },
+  {
+    "id": "skin-c97e27944006_0_so",
+    "name": "Souvenir AWP | Worm God (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Worm God"
+  },
+  {
+    "id": "skin-fb4c997d4376_0",
+    "name": "AWP | Black Box (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Black Box"
+  },
+  {
+    "id": "skin-fb4c997d4376_0_so",
+    "name": "Souvenir AWP | Black Box (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Black Box"
+  },
+  {
+    "id": "skin-a5be0877a3d7_0",
+    "name": "AWP | Ice Coaled (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Ice Coaled"
+  },
+  {
+    "id": "skin-a5be0877a3d7_0_st",
+    "name": "StatTrak™ AWP | Ice Coaled (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Ice Coaled"
+  },
+  {
+    "id": "skin-a5be0877a3d7_0_so",
+    "name": "Souvenir AWP | Ice Coaled (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Ice Coaled"
+  },
+  {
+    "id": "skin-42c6a7e245d3_0",
+    "name": "AWP | LongDog (Factory New)",
+    "weapon": "AWP",
+    "pattern": "LongDog"
+  },
+  {
+    "id": "skin-42c6a7e245d3_0_so",
+    "name": "Souvenir AWP | LongDog (Factory New)",
+    "weapon": "AWP",
+    "pattern": "LongDog"
+  },
+  {
+    "id": "skin-5a39103af835_0",
+    "name": "AWP | Printstream (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Printstream"
+  },
+  {
+    "id": "skin-5a39103af835_0_st",
+    "name": "StatTrak™ AWP | Printstream (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Printstream"
+  },
+  {
+    "id": "skin-5a39103af835_0_so",
+    "name": "Souvenir AWP | Printstream (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Printstream"
+  },
+  {
+    "id": "skin-66197377b028_0",
+    "name": "AWP | Queen's Gambit (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Queen's Gambit"
+  },
+  {
+    "id": "skin-66197377b028_0_st",
+    "name": "StatTrak™ AWP | Queen's Gambit (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Queen's Gambit"
+  },
+  {
+    "id": "skin-66197377b028_0_so",
+    "name": "Souvenir AWP | Queen's Gambit (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Queen's Gambit"
+  },
+  {
+    "id": "skin-6e5532fe3b91_0",
+    "name": "AWP | Sovereign Flame (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Sovereign Flame"
+  },
+  {
+    "id": "skin-6e5532fe3b91_0_so",
+    "name": "Souvenir AWP | Sovereign Flame (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Sovereign Flame"
+  },
+  {
+    "id": "skin-b986a2456e28_0",
+    "name": "AWP | Chrome Cannon (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Chrome Cannon"
+  },
+  {
+    "id": "skin-b986a2456e28_0_st",
+    "name": "StatTrak™ AWP | Chrome Cannon (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Chrome Cannon"
+  },
+  {
+    "id": "skin-b986a2456e28_0_so",
+    "name": "Souvenir AWP | Chrome Cannon (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Chrome Cannon"
+  },
+  {
+    "id": "skin-3a4cc2c7a86f_0",
+    "name": "AWP | Chromatic Aberration (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Chromatic Aberration"
+  },
+  {
+    "id": "skin-3a4cc2c7a86f_0_st",
+    "name": "StatTrak™ AWP | Chromatic Aberration (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Chromatic Aberration"
+  },
+  {
+    "id": "skin-3a4cc2c7a86f_0_so",
+    "name": "Souvenir AWP | Chromatic Aberration (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Chromatic Aberration"
+  },
+  {
+    "id": "skin-cfaaa2fab447_0",
+    "name": "AWP | Oni Taiji (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Oni Taiji"
+  },
+  {
+    "id": "skin-cfaaa2fab447_0_st",
+    "name": "StatTrak™ AWP | Oni Taiji (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Oni Taiji"
+  },
+  {
+    "id": "skin-cfaaa2fab447_0_so",
+    "name": "Souvenir AWP | Oni Taiji (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Oni Taiji"
+  },
+  {
+    "id": "skin-f787cc672771_0",
+    "name": "AWP | Hyper Beast (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Hyper Beast"
+  },
+  {
+    "id": "skin-f787cc672771_0_st",
+    "name": "StatTrak™ AWP | Hyper Beast (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Hyper Beast"
+  },
+  {
+    "id": "skin-f787cc672771_0_so",
+    "name": "Souvenir AWP | Hyper Beast (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Hyper Beast"
+  },
+  {
+    "id": "skin-f2cdadd8b557_0",
+    "name": "AWP | Elite Build (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Elite Build"
+  },
+  {
+    "id": "skin-f2cdadd8b557_0_st",
+    "name": "StatTrak™ AWP | Elite Build (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Elite Build"
+  },
+  {
+    "id": "skin-f2cdadd8b557_0_so",
+    "name": "Souvenir AWP | Elite Build (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Elite Build"
+  },
+  {
+    "id": "skin-7b1ef066823d_0",
+    "name": "AWP | Neo-Noir (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Neo-Noir"
+  },
+  {
+    "id": "skin-7b1ef066823d_0_st",
+    "name": "StatTrak™ AWP | Neo-Noir (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Neo-Noir"
+  },
+  {
+    "id": "skin-7b1ef066823d_0_so",
+    "name": "Souvenir AWP | Neo-Noir (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Neo-Noir"
+  },
+  {
+    "id": "skin-d85f6159fe4a_0",
+    "name": "AWP | Fever Dream (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Fever Dream"
+  },
+  {
+    "id": "skin-d85f6159fe4a_0_st",
+    "name": "StatTrak™ AWP | Fever Dream (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Fever Dream"
+  },
+  {
+    "id": "skin-d85f6159fe4a_0_so",
+    "name": "Souvenir AWP | Fever Dream (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Fever Dream"
+  },
+  {
+    "id": "skin-29f83d73bb6a_0",
+    "name": "AWP | Capillary (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Capillary"
+  },
+  {
+    "id": "skin-29f83d73bb6a_0_st",
+    "name": "StatTrak™ AWP | Capillary (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Capillary"
+  },
+  {
+    "id": "skin-29f83d73bb6a_0_so",
+    "name": "Souvenir AWP | Capillary (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Capillary"
+  },
+  {
+    "id": "skin-d6cf8565026b_0",
+    "name": "AWP | Atheris (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Atheris"
+  },
+  {
+    "id": "skin-d6cf8565026b_0_st",
+    "name": "StatTrak™ AWP | Atheris (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Atheris"
+  },
+  {
+    "id": "skin-d6cf8565026b_0_so",
+    "name": "Souvenir AWP | Atheris (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Atheris"
+  },
+  {
+    "id": "skin-f8cd1aa7fa55_0",
+    "name": "AWP | Containment Breach (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Containment Breach"
+  },
+  {
+    "id": "skin-f8cd1aa7fa55_0_st",
+    "name": "StatTrak™ AWP | Containment Breach (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Containment Breach"
+  },
+  {
+    "id": "skin-f8cd1aa7fa55_0_so",
+    "name": "Souvenir AWP | Containment Breach (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Containment Breach"
+  },
+  {
+    "id": "skin-db4de1c248fa_0",
+    "name": "AWP | Wildfire (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Wildfire"
+  },
+  {
+    "id": "skin-db4de1c248fa_0_st",
+    "name": "StatTrak™ AWP | Wildfire (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Wildfire"
+  },
+  {
+    "id": "skin-db4de1c248fa_0_so",
+    "name": "Souvenir AWP | Wildfire (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Wildfire"
+  },
+  {
+    "id": "skin-d0203eae8335_0",
+    "name": "AWP | Corticera (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Corticera"
+  },
+  {
+    "id": "skin-d0203eae8335_0_st",
+    "name": "StatTrak™ AWP | Corticera (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Corticera"
+  },
+  {
+    "id": "skin-d0203eae8335_0_so",
+    "name": "Souvenir AWP | Corticera (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Corticera"
+  },
+  {
+    "id": "skin-4f8d99d09ded_0",
+    "name": "AWP | Dragon Lore (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Dragon Lore"
+  },
+  {
+    "id": "skin-4f8d99d09ded_0_so",
+    "name": "Souvenir AWP | Dragon Lore (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Dragon Lore"
+  },
+  {
+    "id": "skin-8af685c49feb_0",
+    "name": "AWP | Medusa (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Medusa"
+  },
+  {
+    "id": "skin-8af685c49feb_0_so",
+    "name": "Souvenir AWP | Medusa (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Medusa"
+  },
+  {
+    "id": "skin-97b0720f09ea_0",
+    "name": "AWP | Crakow! (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Crakow!"
+  },
+  {
+    "id": "skin-97b0720f09ea_0_so",
+    "name": "Souvenir AWP | Crakow! (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Crakow!"
+  },
+  {
+    "id": "skin-b889cea4b0a8_0",
+    "name": "AWP | Green Energy (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Green Energy"
+  },
+  {
+    "id": "skin-b889cea4b0a8_0_so",
+    "name": "Souvenir AWP | Green Energy (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Green Energy"
+  },
+  {
+    "id": "skin-c41637779316_0",
+    "name": "AWP | Mortis (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Mortis"
+  },
+  {
+    "id": "skin-c41637779316_0_st",
+    "name": "StatTrak™ AWP | Mortis (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Mortis"
+  },
+  {
+    "id": "skin-c41637779316_0_so",
+    "name": "Souvenir AWP | Mortis (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Mortis"
+  },
+  {
+    "id": "skin-549330dac6c0_0",
+    "name": "AWP | The Prince (Factory New)",
+    "weapon": "AWP",
+    "pattern": "The Prince"
+  },
+  {
+    "id": "skin-549330dac6c0_0_so",
+    "name": "Souvenir AWP | The Prince (Factory New)",
+    "weapon": "AWP",
+    "pattern": "The Prince"
+  },
+  {
+    "id": "skin-a89bff508437_0",
+    "name": "AWP | Exoskeleton (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Exoskeleton"
+  },
+  {
+    "id": "skin-a89bff508437_0_st",
+    "name": "StatTrak™ AWP | Exoskeleton (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Exoskeleton"
+  },
+  {
+    "id": "skin-a89bff508437_0_so",
+    "name": "Souvenir AWP | Exoskeleton (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Exoskeleton"
+  },
+  {
+    "id": "skin-2b99573c887b_0",
+    "name": "AWP | Gungnir (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Gungnir"
+  },
+  {
+    "id": "skin-2b99573c887b_0_so",
+    "name": "Souvenir AWP | Gungnir (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Gungnir"
+  },
+  {
+    "id": "skin-6c02d562ff70_0",
+    "name": "AWP | Desert Hydra (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Desert Hydra"
+  },
+  {
+    "id": "skin-6c02d562ff70_0_so",
+    "name": "Souvenir AWP | Desert Hydra (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Desert Hydra"
+  },
+  {
+    "id": "skin-d42f9ca97ef6_0",
+    "name": "AWP | Duality (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Duality"
+  },
+  {
+    "id": "skin-d42f9ca97ef6_0_st",
+    "name": "StatTrak™ AWP | Duality (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Duality"
+  },
+  {
+    "id": "skin-d42f9ca97ef6_0_so",
+    "name": "Souvenir AWP | Duality (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Duality"
+  },
+  {
+    "id": "skin-78882aeeb9a7_0",
+    "name": "AWP | Phobos (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Phobos"
+  },
+  {
+    "id": "skin-78882aeeb9a7_0_st",
+    "name": "StatTrak™ AWP | Phobos (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Phobos"
+  },
+  {
+    "id": "skin-78882aeeb9a7_0_so",
+    "name": "Souvenir AWP | Phobos (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Phobos"
+  },
+  {
+    "id": "skin-05f333baf59c_0",
+    "name": "AWP | Black Nile (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Black Nile"
+  },
+  {
+    "id": "skin-05f333baf59c_0_so",
+    "name": "Souvenir AWP | Black Nile (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Black Nile"
+  },
+  {
+    "id": "skin-1c7cbe2db8f1_0",
+    "name": "AWP | CMYK (Factory New)",
+    "weapon": "AWP",
+    "pattern": "CMYK"
+  },
+  {
+    "id": "skin-1c7cbe2db8f1_0_so",
+    "name": "Souvenir AWP | CMYK (Factory New)",
+    "weapon": "AWP",
+    "pattern": "CMYK"
+  },
+  {
+    "id": "skin-e668bc5f90c6_0",
+    "name": "AWP | BOOM (Factory New)",
+    "weapon": "AWP",
+    "pattern": "BOOM"
+  },
+  {
+    "id": "skin-e668bc5f90c6_0_st",
+    "name": "StatTrak™ AWP | BOOM (Factory New)",
+    "weapon": "AWP",
+    "pattern": "BOOM"
+  },
+  {
+    "id": "skin-e668bc5f90c6_0_so",
+    "name": "Souvenir AWP | BOOM (Factory New)",
+    "weapon": "AWP",
+    "pattern": "BOOM"
+  },
+  {
+    "id": "skin-665b5d16532c_0",
+    "name": "AWP | Pink DDPAT (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Pink DDPAT"
+  },
+  {
+    "id": "skin-665b5d16532c_0_so",
+    "name": "Souvenir AWP | Pink DDPAT (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Pink DDPAT"
+  },
+  {
+    "id": "skin-b712400e97a9_0",
+    "name": "AWP | Electric Hive (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Electric Hive"
+  },
+  {
+    "id": "skin-b712400e97a9_0_st",
+    "name": "StatTrak™ AWP | Electric Hive (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Electric Hive"
+  },
+  {
+    "id": "skin-b712400e97a9_0_so",
+    "name": "Souvenir AWP | Electric Hive (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Electric Hive"
+  },
+  {
+    "id": "skin-9e9b9cd050d5_0",
+    "name": "AWP | Acheron (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Acheron"
+  },
+  {
+    "id": "skin-9e9b9cd050d5_0_so",
+    "name": "Souvenir AWP | Acheron (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Acheron"
+  },
+  {
+    "id": "skin-4775500ef0bb_0",
+    "name": "AWP | POP AWP (Factory New)",
+    "weapon": "AWP",
+    "pattern": "POP AWP"
+  },
+  {
+    "id": "skin-4775500ef0bb_0_so",
+    "name": "Souvenir AWP | POP AWP (Factory New)",
+    "weapon": "AWP",
+    "pattern": "POP AWP"
+  },
+  {
+    "id": "skin-bc79778fcc59_0",
+    "name": "AWP | Arsenic Spill (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Arsenic Spill"
+  },
+  {
+    "id": "skin-bc79778fcc59_0_so",
+    "name": "Souvenir AWP | Arsenic Spill (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Arsenic Spill"
+  },
+  {
+    "id": "skin-be9ae71d9e43_0",
+    "name": "AWP | Sun in Leo (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Sun in Leo"
+  },
+  {
+    "id": "skin-be9ae71d9e43_0_so",
+    "name": "Souvenir AWP | Sun in Leo (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Sun in Leo"
+  },
+  {
+    "id": "skin-d384f428d432_0",
+    "name": "AWP | Exothermic (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Exothermic"
+  },
+  {
+    "id": "skin-d384f428d432_0_so",
+    "name": "Souvenir AWP | Exothermic (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Exothermic"
+  },
+  {
+    "id": "skin-76f19247a21d_0",
+    "name": "AWP | The End (Factory New)",
+    "weapon": "AWP",
+    "pattern": "The End"
+  },
+  {
+    "id": "skin-76f19247a21d_0_so",
+    "name": "Souvenir AWP | The End (Factory New)",
+    "weapon": "AWP",
+    "pattern": "The End"
+  },
+  {
+    "id": "skin-8d7feec0f6e3_0",
+    "name": "AWP | Safari Mesh (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Safari Mesh"
+  },
+  {
+    "id": "skin-8d7feec0f6e3_0_so",
+    "name": "Souvenir AWP | Safari Mesh (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Safari Mesh"
+  },
+  {
+    "id": "skin-5f61bd5eec0a_0",
+    "name": "AWP | Snake Camo (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Snake Camo"
+  },
+  {
+    "id": "skin-5f61bd5eec0a_0_so",
+    "name": "Souvenir AWP | Snake Camo (Factory New)",
+    "weapon": "AWP",
+    "pattern": "Snake Camo"
+  },
+  {
+    "id": "skin-95831ce7c492_0",
+    "name": "★ Bayonet | Fade (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Fade"
+  },
+  {
+    "id": "skin-95831ce7c492_0_st",
+    "name": "★ StatTrak™ Bayonet | Fade (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Fade"
+  },
+  {
+    "id": "skin-d466b1683b88_0",
+    "name": "★ Bayonet | Doppler (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Doppler"
+  },
+  {
+    "id": "skin-d466b1683b88_0_st",
+    "name": "★ StatTrak™ Bayonet | Doppler (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Doppler"
+  },
+  {
+    "id": "skin-9af6c8a5a9c1_0",
+    "name": "★ Bayonet | Gamma Doppler (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Gamma Doppler"
+  },
+  {
+    "id": "skin-9af6c8a5a9c1_0_st",
+    "name": "★ StatTrak™ Bayonet | Gamma Doppler (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Gamma Doppler"
+  },
+  {
+    "id": "skin-352633fab46b_0",
+    "name": "★ Bayonet | Marble Fade (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Marble Fade"
+  },
+  {
+    "id": "skin-352633fab46b_0_st",
+    "name": "★ StatTrak™ Bayonet | Marble Fade (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Marble Fade"
+  },
+  {
+    "id": "skin-f17c8f06006a_0",
+    "name": "★ Bayonet | Freehand (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Freehand"
+  },
+  {
+    "id": "skin-f17c8f06006a_0_st",
+    "name": "★ StatTrak™ Bayonet | Freehand (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Freehand"
+  },
+  {
+    "id": "skin-8084beee1235_0",
+    "name": "★ Bayonet | Slaughter (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Slaughter"
+  },
+  {
+    "id": "skin-8084beee1235_0_st",
+    "name": "★ StatTrak™ Bayonet | Slaughter (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Slaughter"
+  },
+  {
+    "id": "skin-65d7965e0e39_0",
+    "name": "★ Bayonet | Tiger Tooth (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Tiger Tooth"
+  },
+  {
+    "id": "skin-65d7965e0e39_0_st",
+    "name": "★ StatTrak™ Bayonet | Tiger Tooth (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Tiger Tooth"
+  },
+  {
+    "id": "skin-8971b2788887_0",
+    "name": "★ Bayonet | Blue Steel (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Blue Steel"
+  },
+  {
+    "id": "skin-8971b2788887_0_st",
+    "name": "★ StatTrak™ Bayonet | Blue Steel (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Blue Steel"
+  },
+  {
+    "id": "skin-6bf08149269b_0",
+    "name": "★ Bayonet | Damascus Steel (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Damascus Steel"
+  },
+  {
+    "id": "skin-6bf08149269b_0_st",
+    "name": "★ StatTrak™ Bayonet | Damascus Steel (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Damascus Steel"
+  },
+  {
+    "id": "skin-39cf8d0afb88_0",
+    "name": "★ Bayonet | Stained (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Stained"
+  },
+  {
+    "id": "skin-39cf8d0afb88_0_st",
+    "name": "★ StatTrak™ Bayonet | Stained (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Stained"
+  },
+  {
+    "id": "skin-1a4722df3bb9_0",
+    "name": "★ Bayonet | Case Hardened (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Case Hardened"
+  },
+  {
+    "id": "skin-1a4722df3bb9_0_st",
+    "name": "★ StatTrak™ Bayonet | Case Hardened (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Case Hardened"
+  },
+  {
+    "id": "skin-41061f8a5cc4_0",
+    "name": "★ Bayonet | Lore (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Lore"
+  },
+  {
+    "id": "skin-41061f8a5cc4_0_st",
+    "name": "★ StatTrak™ Bayonet | Lore (Factory New)",
+    "weapon": "Bayonet",
+    "pattern": "Lore"
+  }
+]

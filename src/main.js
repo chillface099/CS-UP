@@ -46,8 +46,6 @@ function shellHTML() {
 
       <div class="header__spacer"></div>
 
-      <div class="white-box-header"></div>
-
       <div class="header__balance">
         <span class="tk"></span>
         <span id="bal-display">${formatTokens(s.balance)}</span>

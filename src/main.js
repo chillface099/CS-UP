@@ -46,7 +46,9 @@ function shellHTML() {
 
       <div class="header__spacer"></div>
 
-      <div class="white-box-header"></div>
+      <div class="white-box-header">
+        <iframe data-aa='2453426' src='//acceptable.a-ads.com/2453426/?size=Adaptive' style='border:0; padding:0; width:100%; height:100%; overflow:hidden; display:block; margin:auto'></iframe>
+      </div>
 
       <div class="header__balance">
         <span class="tk"></span>

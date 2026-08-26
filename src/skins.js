@@ -8,7 +8,6 @@ let _skins = null;
 let _loading = false;
 let _loadPromise = null;
 
-// Premium Grails & Katowice 2014 Stickers (Factory New / Mint) with verified CDN images
 const ICONIC_GRAILS = [
   {
     id: 'sticker-titan-holo-kato14',

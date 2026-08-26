@@ -113,7 +113,6 @@ export function init() {
       const reader = new FileReader();
       reader.onload = (ev) => {
         updateAvatar(ev.target.result);
-        // re-render
         const main = document.querySelector('.main');
         if (main) {
           main.innerHTML = render();
@@ -135,7 +134,6 @@ export function init() {
     _cleanup.push(() => topupBtn.removeEventListener('click', handler));
   }
 
-  // tabs
   document.querySelectorAll('[data-tab]').forEach(btn => {
     const handler = () => {
       _tab = btn.dataset.tab;

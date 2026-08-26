@@ -46,7 +46,6 @@ function shellHTML() {
 
       <div class="header__spacer"></div>
 
-      <!-- EMPTY WHITE BOX NEXT TO BALANCE -->
       <div class="white-box-header"></div>
 
       <div class="header__balance">
@@ -112,7 +111,6 @@ function updateHeader() {
 }
 window.__updateHeader = updateHeader;
 
-// Top Up Modal
 function showTopUp() {
   let selectedAmt = 0;
 
@@ -199,7 +197,6 @@ function showTopUp() {
 }
 window.__showTopUp = showTopUp;
 
-// Simple Clean Login Modal
 function showLogin() {
   const overlay = document.createElement('div');
   overlay.className = 'modal-overlay';

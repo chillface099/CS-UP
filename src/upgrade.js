@@ -1,14 +1,14 @@
 import { getBalance, recordUpgrade, formatTokens } from './state.js';
 import { getSkins, getAffordable, getTargets, getRarityColor } from './skins.js';
 
-let _pickedSkin = null;   // Skin to wager
-let _targetSkin = null;   // Skin to upgrade to
+let _pickedSkin = null;
+let _targetSkin = null;
 let _rolling = false;
-let _ouMode = 'over';     // 'over' or 'under'
-let _activeFilter = null; // { type: 'mult'|'pct', val: number }
+let _ouMode = 'over';
+let _activeFilter = null;
 let _searchL = '';
 let _searchR = '';
-let _sortR = 'price';     // 'price' | 'rarity'
+let _sortR = 'price';
 let _cleanup = [];
 let _consecutiveWins = 0;
 
@@ -30,7 +30,6 @@ function gaugeColor(p) {
   return '#f43f5e';
 }
 
-// Build 360-degree circular gauge SVG
 function buildGaugeSVG(pct, ou) {
   const cx = 180, cy = 180, r = 140;
   const strokeW = 24;
@@ -39,12 +38,9 @@ function buildGaugeSVG(pct, ou) {
   const fillLen = (pct / 100) * circ;
   const gapLen = circ - fillLen;
 
-  // OVER: Fill is centered at the bottom (6 o'clock = 90 deg in SVG circle coordinates)
-  // UNDER: Fill is centered at the top (12 o'clock = 270 deg in SVG circle coordinates)
   const baseCenterDeg = ou === 'over' ? 90 : 270;
   const rot = baseCenterDeg - (fillDeg / 2);
 
-  // 48 radial tick lines outside the ring
   let ticks = '';
   for (let i = 0; i < 48; i++) {
     const a = (i / 48) * 360 - 90;
@@ -58,7 +54,6 @@ function buildGaugeSVG(pct, ou) {
     ticks += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${tickCol}" stroke-width="${isMajor ? 1.5 : 1}"/>`;
   }
 
-  // Text markings at 50% (left & right) and 100% (top)
   const markings = `
     <text x="${cx - r - (strokeW/2) - 14}" y="${cy + 4}" text-anchor="middle" fill="#8896ab" font-size="10" font-weight="700">50%</text>
     <text x="${cx + r + (strokeW/2) + 14}" y="${cy + 4}" text-anchor="middle" fill="#8896ab" font-size="10" font-weight="700">50%</text>
@@ -76,12 +71,10 @@ function buildGaugeSVG(pct, ou) {
         </linearGradient>
       </defs>
       ${ticks}
-      <!-- Outer & Inner Track Borders -->
       <circle cx="${cx}" cy="${cy}" r="${r + (strokeW/2)}" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
       <circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="rgba(22, 16, 36, 0.95)" stroke-width="${strokeW}"/>
       <circle cx="${cx}" cy="${cy}" r="${r - (strokeW/2)}" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
       
-      <!-- Filled Winning Arc -->
       <circle cx="${cx}" cy="${cy}" r="${r}" fill="none"
         stroke="url(#neonGradient)" stroke-width="${strokeW}"
         stroke-dasharray="${fillLen} ${gapLen}"
@@ -91,7 +84,6 @@ function buildGaugeSVG(pct, ou) {
       
       ${markings}
 
-      <!-- Center Pointer Arrow (Initial position pointing up from bottom) -->
       <g id="gauge-pointer" style="transform-origin: ${cx}px ${cy}px; transform: rotate(${ou === 'over' ? 0 : 180}deg)">
         <polygon points="${cx},${cy + r - 10} ${cx - 8},${cy + r + 12} ${cx + 8},${cy + r + 12}" fill="#f43f5e"/>
         <line x1="${cx}" y1="${cy + r - 10}" x2="${cx}" y2="${cy + 55}" stroke="#ec4899" stroke-width="2" stroke-dasharray="3 3" opacity="0.75"/>
@@ -146,7 +138,6 @@ export function render() {
     </div>
 
     <div class="upgrade-panels">
-      <!-- Left Panel: Selected Wager Skin -->
       <div class="upgrade-panel" id="panel-left">
         <div class="upgrade-panel__title">Select skins and balance to use</div>
         ${_pickedSkin
@@ -159,7 +150,6 @@ export function render() {
           : `<div class="upgrade-panel__empty">${arrowsSVG()}<span>Pick from My skins</span></div>`}
       </div>
 
-      <!-- Center: 360 Circle Gauge -->
       <div class="gauge-wrap">
         <div class="gauge" id="gauge">
           ${buildGaugeSVG(pct, _ouMode)}
@@ -171,7 +161,6 @@ export function render() {
         </div>
       </div>
 
-      <!-- Right Panel: Selected Target Skin -->
       <div class="upgrade-panel" id="panel-right">
         <div class="upgrade-panel__title">Select skin for upgrade</div>
         ${_targetSkin
@@ -185,7 +174,6 @@ export function render() {
       </div>
     </div>
 
-    <!-- Controls -->
     <div class="upgrade-controls">
       <div class="upgrade-wager-bar">
         <div class="upgrade-wager__left">
@@ -216,9 +204,7 @@ export function render() {
       </div>
     </div>
 
-    <!-- Bottom Two-Panel Skin Catalogs -->
     <div class="bottom-panels">
-      <!-- Left: My skins (wager choices) -->
       <div class="catalog" id="cat-left">
         <div class="catalog__head">
           <div class="catalog__title">
@@ -233,7 +219,6 @@ export function render() {
         <div class="catalog__grid" id="grid-left"><div class="catalog__loading">Loading available skins...</div></div>
       </div>
 
-      <!-- Right: Select skin (target choices) -->
       <div class="catalog" id="cat-right">
         <div class="catalog__head">
           <div class="catalog__title">
@@ -253,7 +238,6 @@ export function render() {
       </div>
     </div>
 
-    <!-- BIG-ASS EMPTY WHITE BOX BELOW ITEM SELECTORS -->
     <div class="white-box-bottom"></div>
   `;
 }
@@ -376,7 +360,6 @@ function updateRollButton() {
   }
 }
 
-// Multi-layer rigging configuration
 function calculateRiggedOutcome(pct, wagerPrice) {
   let edgeMult = 0.92;
 
@@ -404,7 +387,6 @@ function calculateRiggedOutcome(pct, wagerPrice) {
   return won;
 }
 
-// ---- 5-SECOND RIGGED ROLL ANIMATION ----
 function doRoll() {
   if (_rolling || !_pickedSkin || !_targetSkin) return;
   if (_pickedSkin.price > getBalance()) return;
@@ -452,7 +434,6 @@ function doRoll() {
   const targetTotalDeg = totalRevolutions * 360 + landingAngleDeg;
 
   const pointer = document.getElementById('gauge-pointer');
-  const numEl = document.getElementById('gauge-num');
   const lblEl = document.getElementById('gauge-lbl');
 
   const durationMs = 5000;
@@ -581,7 +562,6 @@ export function init() {
     _cleanup.push(() => btn.removeEventListener('click', handler));
   });
 
-  // Multiplier buttons
   document.querySelectorAll('[data-mx]').forEach(btn => {
     const handler = () => {
       const mx = parseInt(btn.dataset.mx);
@@ -602,7 +582,6 @@ export function init() {
     _cleanup.push(() => btn.removeEventListener('click', handler));
   });
 
-  // Percentage buttons
   document.querySelectorAll('[data-pf]').forEach(btn => {
     const handler = () => {
       const pf = parseInt(btn.dataset.pf);

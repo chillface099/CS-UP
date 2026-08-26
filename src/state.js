@@ -31,7 +31,7 @@ export function loadState() {
 function persist() {
   try {
     localStorage.setItem(KEY, JSON.stringify(_state));
-  } catch { /* quota */ }
+  } catch {}
   _listeners.forEach(fn => fn(_state));
 }
 

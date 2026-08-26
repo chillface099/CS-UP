@@ -18,7 +18,6 @@
   --bg-elevated: rgba(45, 34, 72, 0.94);
   --bg-input: rgba(16, 11, 26, 0.92);
   
-  /* Refined Matte Pink-Purple */
   --primary: #d946ef;
   --primary-hover: #f472b6;
   --primary-deep: #a855f7;
@@ -51,7 +50,6 @@ html, body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* 5X Zoomed-Out Blurred Animated Background Texture Layer */
 .bg-texture-layer {
   position: fixed;
   top: -40px;
@@ -88,7 +86,6 @@ html, body {
   flex-direction: column;
 }
 
-/* Scrollbars */
 ::-webkit-scrollbar { width: 6px; height: 6px; }
 ::-webkit-scrollbar-track { background: var(--bg-surface); }
 ::-webkit-scrollbar-thumb {
@@ -99,7 +96,6 @@ html, body {
   background: var(--primary);
 }
 
-/* ---- TOKEN BADGE ---- */
 .tk {
   display: inline-flex;
   align-items: center;
@@ -118,7 +114,6 @@ html, body {
 .tk--sm { width: 14px; height: 14px; font-size: 9px; border-radius: 3px; }
 .tk--lg { width: 24px; height: 24px; font-size: 13px; border-radius: 6px; }
 
-/* ---- HEADER ---- */
 .header {
   display: flex;
   align-items: center;
@@ -180,12 +175,10 @@ html, body {
   font-variant-numeric: tabular-nums;
 }
 
-/* Push right section to far right */
 .header__spacer {
   flex: 1;
 }
 
-/* Small Wide White Box Next to Balance */
 .white-box-header {
   width: 260px;
   height: 42px;
@@ -268,14 +261,12 @@ html, body {
   object-fit: cover;
 }
 
-/* ---- LAYOUT ---- */
 .layout {
   display: flex;
   flex: 1;
   min-height: 0;
 }
 
-/* ---- LIVE FEED ---- */
 .feed {
   width: 300px;
   min-width: 300px;
@@ -376,7 +367,6 @@ html, body {
   background: rgba(244, 63, 94, 0.16);
 }
 
-/* ---- MAIN CONTAINER ---- */
 .main {
   flex: 1;
   min-width: 0;
@@ -384,7 +374,6 @@ html, body {
   overflow-y: auto;
 }
 
-/* ---- UPGRADE PAGE ---- */
 .upgrade-top-logo {
   display: flex;
   justify-content: center;
@@ -488,7 +477,6 @@ html, body {
   margin-top: 4px;
 }
 
-/* ---- CIRCLE GAUGE ---- */
 .gauge-wrap {
   display: flex;
   flex-direction: column;
@@ -540,7 +528,6 @@ html, body {
   letter-spacing: 1px;
 }
 
-/* ---- CONTROLS ---- */
 .upgrade-controls {
   display: flex;
   flex-direction: column;
@@ -589,7 +576,6 @@ html, body {
   justify-content: center;
 }
 
-/* OVER / UNDER TOGGLE */
 .ou-toggle {
   display: flex;
   border-radius: var(--radius);
@@ -613,7 +599,6 @@ html, body {
   color: #fff;
 }
 
-/* UPGRADE BUTTON */
 .upgrade-btn {
   display: flex;
   align-items: center;
@@ -648,7 +633,6 @@ html, body {
   fill: currentColor;
 }
 
-/* MULTIPLIER BUTTONS */
 .mult-btn {
   background: var(--bg-card);
   color: var(--text-dim);
@@ -669,7 +653,6 @@ html, body {
   color: #fff;
 }
 
-/* ---- BOTTOM TWO-PANEL SKIN GRIDS ---- */
 .bottom-panels {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -771,7 +754,6 @@ html, body {
   font-weight: 600;
 }
 
-/* Big-Ass Empty White Box Below Skin Selectors */
 .white-box-bottom {
   width: 100%;
   height: 260px;
@@ -780,7 +762,6 @@ html, body {
   margin-top: 24px;
 }
 
-/* ---- SKIN CARD ---- */
 .skin-card {
   background: var(--bg-surface);
   border-radius: var(--radius);
@@ -843,7 +824,6 @@ html, body {
   border-radius: 4px;
 }
 
-/* ---- MODALS ---- */
 .modal-overlay {
   position: fixed;
   inset: 0;
@@ -908,7 +888,6 @@ html, body {
   color: #fff;
 }
 
-/* Login Form */
 .login-form { display: flex; flex-direction: column; gap: 14px; width: 100%; }
 .login-form input[type="text"] {
   background: var(--bg-input);
@@ -941,7 +920,6 @@ html, body {
   cursor: not-allowed;
 }
 
-/* TopUp Modal */
 .topup-presets {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -1025,7 +1003,6 @@ html, body {
   cursor: not-allowed;
 }
 
-/* ---- RESULT MODAL ---- */
 .result-overlay {
   position: fixed;
   inset: 0;
@@ -1108,7 +1085,6 @@ html, body {
   transform: translateY(-1px);
 }
 
-/* ---- PROFILE PAGE ---- */
 .profile { max-width: 900px; margin: 0 auto; }
 .profile__card {
   background: var(--bg-card);
@@ -1232,7 +1208,6 @@ html, body {
 .profile__history-result.win { color: var(--green); }
 .profile__history-result.lose { color: var(--red); }
 
-/* ---- TOS PAGE ---- */
 .tos {
   max-width: 800px;
   margin: 0 auto;
@@ -1245,7 +1220,6 @@ html, body {
 .tos p, .tos li { font-size: 13px; color: var(--text-dim); line-height: 1.7; margin-bottom: 8px; }
 .tos ul { padding-left: 20px; margin-bottom: 12px; }
 
-/* ---- FOOTER & DISCLAIMER ---- */
 .disclaimer {
   position: relative;
   z-index: 50;

@@ -25,7 +25,7 @@ function shellHTML() {
   const u = s.user;
   const avatarTag = u?.avatar
     ? `<img src="${u.avatar}" alt="">`
-    : (u?.name?.charAt(0)?.toUpperCase() || '?');
+    : (u?.name?.charAt(0)?.toUpperCase() || 'P');
 
   return `
     <header class="header">
@@ -46,9 +46,7 @@ function shellHTML() {
 
       <div class="header__spacer"></div>
 
-      <div class="white-box-header">
-        <iframe data-aa='2453426' src='//acceptable.a-ads.com/2453426/?size=Adaptive' style='border:0; padding:0; width:100%; height:100%; overflow:hidden; display:block; margin:auto'></iframe>
-      </div>
+      <div class="white-box-header"></div>
 
       <div class="header__balance">
         <span class="tk"></span>
@@ -199,48 +197,6 @@ function showTopUp() {
 }
 window.__showTopUp = showTopUp;
 
-function showLogin() {
-  const overlay = document.createElement('div');
-  overlay.className = 'modal-overlay';
-  overlay.innerHTML = `
-    <div class="modal modal--login">
-      <div class="login-header">
-        <img src="/logo.png" alt="CSup" class="login-logo-img">
-        <div class="modal__title" style="margin-top:14px;margin-bottom:6px">Welcome to CS-UP</div>
-        <div style="font-size:13px;color:var(--text-muted);margin-bottom:20px">Enter a nickname to begin playing</div>
-      </div>
-      <div class="login-form">
-        <input type="text" id="ln-name" placeholder="Enter username..." maxlength="16" autocomplete="off" autofocus>
-        <button class="login-submit" id="ln-submit" disabled>Play Now</button>
-      </div>
-    </div>
-  `;
-  document.body.appendChild(overlay);
-
-  const nameInput = overlay.querySelector('#ln-name');
-  const submitBtn = overlay.querySelector('#ln-submit');
-
-  const handleSubmit = () => {
-    const name = nameInput.value.trim();
-    if (!name) return;
-    setUser(name, null);
-    overlay.remove();
-    bootApp();
-  };
-
-  nameInput.addEventListener('input', () => {
-    submitBtn.disabled = !nameInput.value.trim();
-  });
-
-  nameInput.addEventListener('keydown', (e) => {
-    if (e.key === 'Enter' && nameInput.value.trim()) {
-      handleSubmit();
-    }
-  });
-
-  submitBtn.addEventListener('click', handleSubmit);
-}
-
 function startLiveCounters() {
   setInterval(() => {
     onlineCount += Math.floor(Math.random() * 5) - 2;
@@ -274,10 +230,9 @@ function main() {
   loadState();
   const s = getState();
   if (!s.user) {
-    showLogin();
-  } else {
-    bootApp();
+    setUser('Player' + Math.floor(Math.random() * 8999 + 1000), null);
   }
+  bootApp();
 }
 
 main();
